@@ -1,0 +1,15 @@
+[project]
+name = "reflex-notion-clean-writer"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "dspy>=3.2.1",
+    "mcp>=1.28.1",
+    "pydantic>=2.13.4",
+    "reflex>=0.9.6.post1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

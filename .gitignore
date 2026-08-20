@@ -1,0 +1,9 @@
+assets/external/
+__pycache__/
+*.db
+.web
+*.py[cod]
+.states
+.venv/
+.pytest_cache/
+.env.local
